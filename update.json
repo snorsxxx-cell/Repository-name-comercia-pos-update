@@ -1,9 +1,9 @@
 {
-  "version": "3.1.45",
-  "url": "https://github.com/snorsxxx-cell/Repository-name-comercia-pos-update/releases/download/3.1.45/ComerciaPOS_Setup_3.1.45.exe",
-  "sha256": "300f35db229d3c7c5f79956a1e0bdf594c2d398a36386a6d7f3329024e3f11a5",
+  "version": "3.1.47",
+  "url": "https://github.com/snorsxxx-cell/Repository-name-comercia-pos-update/releases/download/3.1.47/ComerciaPOS_Setup_3.1.47.exe",
+  "sha256": "08756862a9a59bef72ae1815228ddefa27322ee17cce5cec0a90a8d30fb9b045",
   "publisherThumbprint": "",
-  "notes": "Nuevos precios personalizados, control de productos por número de serie e IMEI, captura inteligente de identificadores, códigos de productos en tickets, mejoras en licencias y estabilidad general.",
+  "notes": "Licencias Cloud.",
   "sizeMb": 226.0,
   "requiresRestart": true,
   "minimumDisplaySeconds": 30,
